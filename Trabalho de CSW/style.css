@@ -1,0 +1,32 @@
+.alinhado1{
+
+text-align: right;
+}
+.imagem1{
+
+    position:absolute;
+    float: left;
+    left: 20%;
+    top: 350px;
+    }
+.container1{
+    display: grid;
+    grid-template-columns: repeat(2,300px);
+     justify-content: space-between;
+     grid-template-rows: 50px, 300px;
+     background-color: aqua;
+}
+.item{
+ 
+
+}
+ 
+.imagem2{
+position: absolute;
+left:62%;
+top: 350px;
+
+}
+
+
+
